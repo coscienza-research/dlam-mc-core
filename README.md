@@ -87,7 +87,9 @@ params = SimParams(
 )
 
 result = run_simulation(params)
-print(f"Final magnetizations: m1={result.m1[-1]:.4f}, m2={result.m2[-1]:.4f}, m3={result.m3[-1]:.4f}")
+print(
+    f"Final magnetizations: m1={result.m1[-1]:.4f}, m2={result.m2[-1]:.4f}, m3={result.m3[-1]:.4f}"
+)
 ```
 
 ### Multi-Seed Batch Execution
