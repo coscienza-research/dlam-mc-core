@@ -16,6 +16,9 @@ preferred-citation:
       family-names: Barra
     - given-names: Fabrizio
       family-names: Durante
+      affiliation: "Università del Salento"
+      orcid: "https://orcid.org/0000-0002-4899-1080"
+      website: "https://github.com/fbdurante"
     - given-names: Andrea
       family-names: Ladiana
     - given-names: Michela
